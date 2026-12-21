@@ -1,0 +1,1 @@
+Mesh2Motion CC0, source https://github.com/Mesh2Motion/mesh2motion-app/tree/342da14956893dab0d2a4687588c2ce09f423e01/static/assets/human/animations
