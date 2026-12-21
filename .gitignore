@@ -1,0 +1,14 @@
+# Local models, licensed third-party assets, private files
+*.vrm
+*.vrma
+*official*
+*.before-*
+index.before*.html
+.qa*
+qa-profile/
+.transfer-tools/
+AliceChan*
+*.mp4
+*.webm
+.env*
+node_modules/
